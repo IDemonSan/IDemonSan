@@ -37,7 +37,7 @@
 > Desarrollador Full Stack con enfoque en Backend
 ```
 
-- **🎓 SENATI:** Formación en arquitecturas escalables y alto rendimiento. [reference:0]
+- **🎓 SENATI:** Formación en arquitecturas escalables y alto rendimiento.
 - **🤔 Filosofía:** _"2 horas de planificación ahorran 2 semanas de código"_ — Diseño limpio, patrones sólidos, UX/UI accesibles.
 - **🥊 Disciplina:** La misma que me lleva al gimnasio de Muay Thai se refleja en mis commits: consistencia, resolución metódica y mejora continua.
 - **🎯 Objetivo:** Dominar el **Full-Stack** y la automatización en la nube.
