@@ -15,7 +15,7 @@
       </a>
     </td>
     <td>
-      <a href="https://brandon-huerta.is-a.dev">
+      <a href="https://brandonhuerta-portfolio.vercel.app/">
         <img src="assets/icons/icon-contacto/portafolio.png" alt="Portafolio" height="18"> <b>Portafolio</b>
       </a>
     </td>
